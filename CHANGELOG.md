@@ -5,6 +5,8 @@ All notable user-facing changes are documented here. Version numbers follow
 
 ## [Unreleased]
 
+## [0.2.6] - 2026-12-16
+
 ### Changed
 
 - The app-store card now opens Ro-Store instead of Plasma Discover, which is no longer shipped on Ro-ASD.

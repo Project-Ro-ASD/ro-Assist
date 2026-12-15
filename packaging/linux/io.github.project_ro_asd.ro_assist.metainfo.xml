@@ -24,6 +24,11 @@
   <url type="bugtracker">https://github.com/Project-Ro-ASD/ro-Assist/issues</url>
   <content_rating type="oars-1.1"/>
   <releases>
+    <release version="0.2.6" date="2026-12-16">
+      <description>
+        <p>The app-store card opens Ro-Store instead of Plasma Discover.</p>
+      </description>
+    </release>
     <release version="0.2.5" date="2026-09-21">
       <description>
         <p>Packaging metadata fix and producer-side rpmlint release gating.</p>
