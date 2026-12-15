@@ -46,7 +46,9 @@ ro-assist
 - **ro-Control:** Provides the separate graphics-driver and hardware-management
   workflow. ro-Assist opens it only when installed and required by a detected
   graphics risk.
-- **Discover:** The app-store card attempts `plasma-discover`, then `discover`.
+- **Ro-Store:** The app-store card opens `ro-store`. Ro-Store replaces Plasma
+  Discover on Ro-ASD; if it is missing, ro-Assist explains that the
+  `ro-store` package is needed.
 - **Printer support:** Selecting installation runs `pkexec dnf install -y
   ro-printer-support`.
 - **KDE printer/scanner tools:** ro-Assist opens `kcmshell6 kcm_printer_manager`

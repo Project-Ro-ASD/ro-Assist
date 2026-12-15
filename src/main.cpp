@@ -79,7 +79,7 @@ int main(int argc, char *argv[])
     QApplication a(argc, argv);
 
     QCommandLineParser parser;
-    parser.setApplicationDescription("Fedora KDE desktop assistant for system maintenance");
+    parser.setApplicationDescription("Ro-ASD desktop assistant for system maintenance");
     parser.addHelpOption();
     parser.addVersionOption();
     QCommandLineOption autostartOption("autostart", "Launch from the desktop autostart entry.");

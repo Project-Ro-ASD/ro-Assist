@@ -70,6 +70,14 @@ public:
   static bool open();
 };
 
+// Ro-Store is the Ro-ASD application store and replaces Plasma Discover.
+class RoStoreIntegration {
+public:
+  static QString executableName();
+  static bool isAvailable();
+  static bool open();
+};
+
 } // namespace RoAssist
 
 #endif // ROASSIST_SYSTEM_SERVICES_H

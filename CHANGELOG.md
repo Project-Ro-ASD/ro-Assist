@@ -3,6 +3,13 @@
 All notable user-facing changes are documented here. Version numbers follow
 [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Changed
+
+- The app-store card now opens Ro-Store instead of Plasma Discover, which is no longer shipped on Ro-ASD.
+- The command-line description names Ro-ASD instead of Fedora KDE.
+
 ## [0.2.5] - 2026-09-21
 
 ### Packaging
