@@ -152,12 +152,12 @@
         <translation>Kapat</translation>
     </message>
     <message>
-        <source>Discover Not Found</source>
-        <translation>Discover Bulunamadı</translation>
+        <source>Ro-Store Not Found</source>
+        <translation>Ro-Store Bulunamadı</translation>
     </message>
     <message>
-        <source>Discover could not be started. Install or open applications through your distribution package manager.</source>
-        <translation>Discover başlatılamadı. Uygulamaları dağıtımınızın paket yöneticisi üzerinden kurabilir veya açabilirsiniz.</translation>
+        <source>Ro-Store could not be started. Check that the ro-store package is installed.</source>
+        <translation>Ro-Store başlatılamadı. ro-store paketinin kurulu olduğunu denetleyin.</translation>
     </message>
     <message>
         <source>Error</source>
@@ -264,8 +264,8 @@
         <translation>Paketler kuruluyor... (%1/%2)</translation>
     </message>
     <message>
-        <source>Fedora KDE desktop assistant for system maintenance</source>
-        <translation>Fedora KDE masaüstü sistem bakım asistanı</translation>
+        <source>Ro-ASD desktop assistant for system maintenance</source>
+        <translation>Ro-ASD masaüstü sistem bakım asistanı</translation>
     </message>
     <message>
         <source>Launch from the desktop autostart entry.</source>

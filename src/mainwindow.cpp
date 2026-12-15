@@ -2298,9 +2298,7 @@ void MainWindow::showAboutDialog() {
 }
 
 void MainWindow::dummyAppStoreAction() {
-  if (QProcess::startDetached(QStringLiteral("plasma-discover")))
-    return;
-  if (QProcess::startDetached(QStringLiteral("discover")))
+  if (RoAssist::RoStoreIntegration::open())
     return;
   QMessageBox::information(
       this,

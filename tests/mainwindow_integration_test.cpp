@@ -1,4 +1,5 @@
 #include "roassist/mainwindow.h"
+#include "roassist/ui_texts.h"
 
 #include <QtTest/QtTest>
 #include <QDir>
@@ -23,6 +24,7 @@ private slots:
     void telemetryPreferencePagePersistsSliderLevel();
     void updateScreenShowsNouveauRiskAndRoControlAction();
     void compactWindowKeepsLongPagesReachable();
+    void appStoreOpensRoStoreInsteadOfDiscover();
 };
 
 void MainWindowIntegrationTest::initTestCase()
@@ -343,6 +345,36 @@ void MainWindowIntegrationTest::updateScreenShowsNouveauRiskAndRoControlAction()
     qunsetenv("RO_ASSIST_TEST_LSPCI");
     qunsetenv("RO_ASSIST_TEST_LSMOD");
     qunsetenv("RO_ASSIST_TEST_RO_CONTROL_AVAILABLE");
+}
+
+void MainWindowIntegrationTest::appStoreOpensRoStoreInsteadOfDiscover()
+{
+    QCOMPARE(RoAssist::RoStoreIntegration::executableName(),
+             QString("ro-store"));
+
+    qputenv("RO_ASSIST_TEST_RO_STORE_AVAILABLE", "0");
+    QVERIFY(!RoAssist::RoStoreIntegration::isAvailable());
+    QVERIFY(!RoAssist::RoStoreIntegration::open());
+
+    qputenv("RO_ASSIST_TEST_RO_STORE_AVAILABLE", "1");
+    qputenv("RO_ASSIST_TEST_RO_STORE_OPEN", "1");
+    QVERIFY(RoAssist::RoStoreIntegration::open());
+    qunsetenv("RO_ASSIST_TEST_RO_STORE_AVAILABLE");
+    qunsetenv("RO_ASSIST_TEST_RO_STORE_OPEN");
+
+    const QStringList languages = {"en", "tr", "es", "de", "fr"};
+    for (const QString &language : languages) {
+        const auto bundle =
+            RoAssist::UiTexts::buildBundle(language, false, false, false, false);
+        const QStringList storeTexts = {
+            bundle.appStoreOpenButton, bundle.slide3Description,
+            RoAssist::UiTexts::storeVersionTitle(language),
+            RoAssist::UiTexts::storeVersionMessage(language)};
+        for (const QString &text : storeTexts) {
+            QVERIFY2(text.contains("Ro-Store"), qPrintable(language + ": " + text));
+            QVERIFY2(!text.contains("Discover"), qPrintable(language + ": " + text));
+        }
+    }
 }
 
 QTEST_MAIN(MainWindowIntegrationTest)

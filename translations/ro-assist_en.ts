@@ -152,12 +152,12 @@
         <translation>Close</translation>
     </message>
     <message>
-        <source>Discover Not Found</source>
-        <translation>Discover Not Found</translation>
+        <source>Ro-Store Not Found</source>
+        <translation>Ro-Store Not Found</translation>
     </message>
     <message>
-        <source>Discover could not be started. Install or open applications through your distribution package manager.</source>
-        <translation>Discover could not be started. Install or open applications through your distribution package manager.</translation>
+        <source>Ro-Store could not be started. Check that the ro-store package is installed.</source>
+        <translation>Ro-Store could not be started. Check that the ro-store package is installed.</translation>
     </message>
     <message>
         <source>Error</source>
@@ -264,8 +264,8 @@
         <translation>Installing packages... (%1/%2)</translation>
     </message>
     <message>
-        <source>Fedora KDE desktop assistant for system maintenance</source>
-        <translation>Fedora KDE desktop assistant for system maintenance</translation>
+        <source>Ro-ASD desktop assistant for system maintenance</source>
+        <translation>Ro-ASD desktop assistant for system maintenance</translation>
     </message>
     <message>
         <source>Launch from the desktop autostart entry.</source>

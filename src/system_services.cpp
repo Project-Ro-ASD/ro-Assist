@@ -217,4 +217,26 @@ bool RoControlIntegration::open() {
   return QProcess::startDetached(executableName());
 }
 
+QString RoStoreIntegration::executableName() {
+  return QStringLiteral("ro-store");
+}
+
+bool RoStoreIntegration::isAvailable() {
+#ifdef RO_ASSIST_TESTING
+  if (qEnvironmentVariableIsSet("RO_ASSIST_TEST_RO_STORE_AVAILABLE"))
+    return envFlagEnabled("RO_ASSIST_TEST_RO_STORE_AVAILABLE");
+#endif
+  return SystemUpdateService::commandExists(executableName());
+}
+
+bool RoStoreIntegration::open() {
+  if (!isAvailable())
+    return false;
+#ifdef RO_ASSIST_TESTING
+  if (qEnvironmentVariableIsSet("RO_ASSIST_TEST_RO_STORE_OPEN"))
+    return envFlagEnabled("RO_ASSIST_TEST_RO_STORE_OPEN");
+#endif
+  return QProcess::startDetached(executableName());
+}
+
 } // namespace RoAssist
