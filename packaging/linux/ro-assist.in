@@ -1,5 +1,10 @@
 #!/bin/sh
 
+# The setup wizard also starts a KDE session, before the real user exists.
+if [ "${1:-}" = "--autostart" ] && [ "$(id -un)" = "plasma-setup" ]; then
+    exit 0
+fi
+
 : "${QT_QPA_PLATFORM:=xcb}"
 : "${QT_XCB_GL_INTEGRATION:=xcb_glx}"
 
