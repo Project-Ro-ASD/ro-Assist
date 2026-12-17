@@ -3,6 +3,7 @@
 
 #include <QtTest/QtTest>
 #include <QDir>
+#include <QGuiApplication>
 #include <QSettings>
 #include <QScrollArea>
 #include <QScrollBar>
@@ -64,6 +65,9 @@ void MainWindowIntegrationTest::languageSwitchUpdatesPrimaryTexts()
                               Q_ARG(QAction *, &english));
     QVERIFY(languageButton->text().contains("English"));
     QCOMPARE(updateButton->text(), QString("Update System"));
+    // Application naming v1: functional visible name without the "Ro" prefix.
+    QCOMPARE(window.windowTitle(), QString("Welcome"));
+    QCOMPARE(QGuiApplication::applicationDisplayName(), QString("Welcome"));
 
     QAction turkish;
     turkish.setData(QStringLiteral("tr"));
@@ -71,6 +75,8 @@ void MainWindowIntegrationTest::languageSwitchUpdatesPrimaryTexts()
                               Q_ARG(QAction *, &turkish));
     QVERIFY(languageButton->text().contains("Türkçe"));
     QCOMPARE(updateButton->text(), QString("Sistemi Güncelle"));
+    QCOMPARE(window.windowTitle(), QString("Hoş Geldiniz"));
+    QCOMPARE(QGuiApplication::applicationDisplayName(), QString("Hoş Geldiniz"));
 
     QAction spanish;
     spanish.setData(QStringLiteral("es"));
@@ -78,6 +84,7 @@ void MainWindowIntegrationTest::languageSwitchUpdatesPrimaryTexts()
                               Q_ARG(QAction *, &spanish));
     QVERIFY(languageButton->text().contains("Español"));
     QCOMPARE(updateButton->text(), QString("Actualizar Sistema"));
+    QCOMPARE(window.windowTitle(), QString("Welcome"));
 
     QAction german;
     german.setData(static_cast<int>(MainWindow::DE));
@@ -153,7 +160,7 @@ void MainWindowIntegrationTest::firstRunRequiresOrderedCompletion()
     for (int index = 0; index < 5; ++index) {
         QMetaObject::invokeMethod(&window, "advanceWelcome");
     }
-    QCOMPARE(nextButton->text(), QString("Open ro-Assist"));
+    QCOMPARE(nextButton->text(), QString("Get Started"));
 
     QMetaObject::invokeMethod(&window, "advanceWelcome");
     QVERIFY(mainStack->currentWidget()->isAncestorOf(dashboardCard));
@@ -340,7 +347,7 @@ void MainWindowIntegrationTest::updateScreenShowsNouveauRiskAndRoControlAction()
     QTRY_VERIFY(riskLabel->text().contains("NVIDIA GPU with nouveau"));
     QVERIFY(!roControlButton->isHidden());
     QVERIFY(roControlButton->isEnabled());
-    QCOMPARE(roControlButton->text(), QString("Open ro Control"));
+    QCOMPARE(roControlButton->text(), QString("Open Hardware Center"));
 
     qunsetenv("RO_ASSIST_TEST_LSPCI");
     qunsetenv("RO_ASSIST_TEST_LSMOD");

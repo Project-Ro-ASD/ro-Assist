@@ -1,8 +1,10 @@
 [Desktop Entry]
 Type=Application
 Version=1.0
-Name=ro-Assist Welcome
+Name=Welcome
+Name[tr]=Hoş Geldiniz
 Comment=Launch the Ro-ASD first-run and maintenance center on the first KDE login
+Comment[tr]=İlk KDE oturumunda Ro-ASD ilk kurulum ve bakım merkezini başlatır
 Exec=env QT_QPA_PLATFORM=xcb QT_XCB_GL_INTEGRATION=xcb_glx ro-assist --autostart
 Icon=ro-assist
 Terminal=false

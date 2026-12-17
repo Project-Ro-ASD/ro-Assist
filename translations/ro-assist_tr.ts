@@ -100,8 +100,8 @@
         <translation>Oyun için Temel Araçlar</translation>
     </message>
     <message>
-        <source>Install or update GameMode, MangoHud and Vulkan tools. Driver handling stays in ro Control.</source>
-        <translation>GameMode, MangoHud ve Vulkan araçlarını kurabilir veya güncelleyebilirsiniz. Sürücü kurulumu ro Control'e bırakılır.</translation>
+        <source>Install or update GameMode, MangoHud and Vulkan tools. Driver handling stays in Hardware Center.</source>
+        <translation>GameMode, MangoHud ve Vulkan araçlarını kurabilir veya güncelleyebilirsiniz. Sürücü kurulumu Donanım Merkezi'ne bırakılır.</translation>
     </message>
     <message>
         <source>Open Gaming Tools</source>
@@ -276,8 +276,8 @@
         <translation>UI oluştur ve hemen çık.</translation>
     </message>
     <message>
-        <source>ro-Assist</source>
-        <translation>ro-Assist</translation>
+        <source>Welcome</source>
+        <translation>Hoş Geldiniz</translation>
     </message>
 </context>
 </TS>
