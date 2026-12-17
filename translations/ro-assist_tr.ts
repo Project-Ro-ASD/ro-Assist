@@ -152,12 +152,12 @@
         <translation>Kapat</translation>
     </message>
     <message>
-        <source>Ro-Store Not Found</source>
-        <translation>Ro-Store Bulunamadı</translation>
+        <source>Software Store Not Found</source>
+        <translation>Uygulama Mağazası Bulunamadı</translation>
     </message>
     <message>
-        <source>Ro-Store could not be started. Check that the ro-store package is installed.</source>
-        <translation>Ro-Store başlatılamadı. ro-store paketinin kurulu olduğunu denetleyin.</translation>
+        <source>Software Store could not be started. Check that the ro-store package is installed.</source>
+        <translation>Uygulama Mağazası başlatılamadı. ro-store paketinin kurulu olduğunu denetleyin.</translation>
     </message>
     <message>
         <source>Error</source>

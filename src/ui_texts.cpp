@@ -136,9 +136,9 @@ Bundle buildBundle(const QString &languageCode, bool darkTheme,
                           : (es ? QStringLiteral("Descubre aplicaciones recomendadas")
                                 : QStringLiteral("Discover Recommended Apps"));
   bundle.slide3Description =
-      tr ? QStringLiteral("Ro-ASD için önerilen uygulama kategorilerine göz atın; uygulamaları Ro-Store üzerinden kurabilirsiniz.")
-         : (es ? QStringLiteral("Revise categorías recomendadas para Ro-ASD; puede instalar aplicaciones con Ro-Store.")
-               : QStringLiteral("Browse recommended categories for Ro-ASD; install applications with Ro-Store."));
+      tr ? QStringLiteral("Ro-ASD için önerilen uygulama kategorilerine göz atın; uygulamaları Uygulama Mağazası üzerinden kurabilirsiniz.")
+         : (es ? QStringLiteral("Revise categorías recomendadas para Ro-ASD; puede instalar aplicaciones con Software Store.")
+               : QStringLiteral("Browse recommended categories for Ro-ASD; install applications with Software Store."));
   bundle.appStoreSlideButton =
       tr ? QStringLiteral("Mağazaya Git")
          : (es ? QStringLiteral("Ir a Tienda de Apps")
@@ -148,9 +148,9 @@ Bundle buildBundle(const QString &languageCode, bool darkTheme,
          : (es ? QStringLiteral("Aplicaciones recomendadas")
                : QStringLiteral("Recommended Applications"));
   bundle.appStoreOpenButton =
-      tr ? QStringLiteral("Ro-Store'u Aç")
-         : (es ? QStringLiteral("Abrir Ro-Store")
-               : QStringLiteral("Open Ro-Store"));
+      tr ? QStringLiteral("Uygulama Mağazası'nı Aç")
+         : (es ? QStringLiteral("Abrir Software Store")
+               : QStringLiteral("Open Software Store"));
   bundle.slide4Title =
       tr ? QStringLiteral("Biz Kimiz? Topluluğumuzu Keşfedin")
          : (es ? QStringLiteral("¿Quiénes somos? Nuestra comunidad")
@@ -351,10 +351,10 @@ Bundle buildBundle(const QString &languageCode, bool darkTheme,
     bundle.slide2Title = QStringLiteral("Links und Unterstützung");
     bundle.slide2Description = QStringLiteral("Hilfe, Dokumentation und Quellcode an einem Ort.");
     bundle.slide3Title = QStringLiteral("Empfohlene Anwendungen entdecken");
-    bundle.slide3Description = QStringLiteral("Durchsuchen Sie empfohlene Kategorien für Ro-ASD; Anwendungen installieren Sie mit Ro-Store.");
+    bundle.slide3Description = QStringLiteral("Durchsuchen Sie empfohlene Kategorien für Ro-ASD; Anwendungen installieren Sie mit Software Store.");
     bundle.appStoreSlideButton = QStringLiteral("Zum Store");
     bundle.appStoreTitle = QStringLiteral("Empfohlene Anwendungen");
-    bundle.appStoreOpenButton = QStringLiteral("Ro-Store öffnen");
+    bundle.appStoreOpenButton = QStringLiteral("Software Store öffnen");
     bundle.slide4Title = QStringLiteral("Wer sind wir? Entdecken Sie unsere Gemeinschaft");
     bundle.slide4Description = QStringLiteral("Als Open-Source-Softwareentwicklungsclub der Yozgat-Bozok-Universität arbeiten wir am Ro-ASD-Projekt.");
     bundle.communityButton = QStringLiteral("Dem Club beitreten");
@@ -426,10 +426,10 @@ Bundle buildBundle(const QString &languageCode, bool darkTheme,
     bundle.slide2Title = QStringLiteral("Liens et assistance");
     bundle.slide2Description = QStringLiteral("Accédez à l'aide, la documentation et au code source depuis un seul endroit.");
     bundle.slide3Title = QStringLiteral("Découvrir les applications recommandées");
-    bundle.slide3Description = QStringLiteral("Parcourez les catégories recommandées pour Ro-ASD ; installez les applications avec Ro-Store.");
+    bundle.slide3Description = QStringLiteral("Parcourez les catégories recommandées pour Ro-ASD ; installez les applications avec Software Store.");
     bundle.appStoreSlideButton = QStringLiteral("Accéder au magasin");
     bundle.appStoreTitle = QStringLiteral("Applications recommandées");
-    bundle.appStoreOpenButton = QStringLiteral("Ouvrir Ro-Store");
+    bundle.appStoreOpenButton = QStringLiteral("Ouvrir Software Store");
     bundle.slide4Title = QStringLiteral("Qui sommes-nous ? Découvrez notre communauté");
     bundle.slide4Description = QStringLiteral("Nous travaillons sur le projet Ro-ASD au sein du club de développement de logiciels libres de l'université Yozgat Bozok.");
     bundle.communityButton = QStringLiteral("Rejoindre le club");
@@ -538,19 +538,19 @@ QString versionText(const QString &languageCode, const QString &version) {
 }
 
 QString storeVersionTitle(const QString &languageCode) {
-  RETURN_ADDITIONAL_TRANSLATION("Ro-Store nicht gefunden", "Ro-Store introuvable")
+  RETURN_ADDITIONAL_TRANSLATION("Software Store nicht gefunden", "Software Store introuvable")
   return isTurkish(languageCode)
-             ? QStringLiteral("Ro-Store Bulunamadı")
-             : (isSpanish(languageCode) ? QStringLiteral("Ro-Store no encontrado")
-                                        : QStringLiteral("Ro-Store Not Found"));
+             ? QStringLiteral("Uygulama Mağazası Bulunamadı")
+             : (isSpanish(languageCode) ? QStringLiteral("Software Store no encontrado")
+                                        : QStringLiteral("Software Store Not Found"));
 }
 
 QString storeVersionMessage(const QString &languageCode) {
-  RETURN_ADDITIONAL_TRANSLATION("Ro-Store konnte nicht gestartet werden. Prüfen Sie, ob das Paket ro-store installiert ist.", "Ro-Store n'a pas pu démarrer. Vérifiez que le paquet ro-store est installé.")
+  RETURN_ADDITIONAL_TRANSLATION("Software Store konnte nicht gestartet werden. Prüfen Sie, ob das Paket ro-store installiert ist.", "Software Store n'a pas pu démarrer. Vérifiez que le paquet ro-store est installé.")
   return isTurkish(languageCode)
-             ? QStringLiteral("Ro-Store başlatılamadı. ro-store paketinin kurulu olduğunu denetleyin.")
-             : (isSpanish(languageCode) ? QStringLiteral("No se pudo iniciar Ro-Store. Compruebe que el paquete ro-store está instalado.")
-                                        : QStringLiteral("Ro-Store could not be started. Check that the ro-store package is installed."));
+             ? QStringLiteral("Uygulama Mağazası başlatılamadı. ro-store paketinin kurulu olduğunu denetleyin.")
+             : (isSpanish(languageCode) ? QStringLiteral("No se pudo iniciar Software Store. Compruebe que el paquete ro-store está instalado.")
+                                        : QStringLiteral("Software Store could not be started. Check that the ro-store package is installed."));
 }
 
 QString errorTitle(const QString &languageCode) {

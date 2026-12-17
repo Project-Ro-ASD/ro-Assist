@@ -378,7 +378,9 @@ void MainWindowIntegrationTest::appStoreOpensRoStoreInsteadOfDiscover()
             RoAssist::UiTexts::storeVersionTitle(language),
             RoAssist::UiTexts::storeVersionMessage(language)};
         for (const QString &text : storeTexts) {
-            QVERIFY2(text.contains("Ro-Store"), qPrintable(language + ": " + text));
+            QVERIFY2(text.contains(language == "tr" ? "Uygulama Mağazası" : "Software Store"),
+                     qPrintable(language + ": " + text));
+            QVERIFY2(!text.contains("Ro-Store"), qPrintable(language + ": " + text));
             QVERIFY2(!text.contains("Discover"), qPrintable(language + ": " + text));
         }
     }
