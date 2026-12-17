@@ -72,9 +72,9 @@ Bundle buildBundle(const QString &languageCode, bool darkTheme,
                            : (es ? QStringLiteral("Siguiente")
                                  : QStringLiteral("Next"));
   bundle.welcomeFinish =
-      tr ? QStringLiteral("ro-Assist'i Aç")
-         : (es ? QStringLiteral("Abrir ro-Assist")
-               : QStringLiteral("Open ro-Assist"));
+      tr ? QStringLiteral("Başla")
+         : (es ? QStringLiteral("Comenzar")
+               : QStringLiteral("Get Started"));
   bundle.welcomeProgress = tr ? QStringLiteral("Adım %1 / %2")
                               : (es ? QStringLiteral("Paso %1 de %2")
                                     : QStringLiteral("Step %1 of %2"));
@@ -166,9 +166,9 @@ Bundle buildBundle(const QString &languageCode, bool darkTheme,
                           : (es ? QStringLiteral("Herramientas básicas de juego")
                                 : QStringLiteral("Basic Gaming Tools"));
   bundle.slide5Description =
-      tr ? QStringLiteral("GameMode, MangoHud ve Vulkan araçlarını kurabilir veya güncelleyebilirsiniz. Sürücü kurulumu ro Control'e bırakılır.")
-         : (es ? QStringLiteral("Puede instalar o actualizar GameMode, MangoHud y herramientas Vulkan. Los controladores se dejan a ro Control.")
-               : QStringLiteral("Install or update GameMode, MangoHud and Vulkan tools. Driver handling stays in ro Control."));
+      tr ? QStringLiteral("GameMode, MangoHud ve Vulkan araçlarını kurabilir veya güncelleyebilirsiniz. Sürücü kurulumu Donanım Merkezi'ne bırakılır.")
+         : (es ? QStringLiteral("Puede instalar o actualizar GameMode, MangoHud y herramientas Vulkan. Los controladores se dejan a Hardware Center.")
+               : QStringLiteral("Install or update GameMode, MangoHud and Vulkan tools. Driver handling stays in Hardware Center."));
   bundle.librarySlideButton =
       tr ? QStringLiteral("Oyun Araçlarını Aç")
          : (es ? QStringLiteral("Abrir herramientas de juego")
@@ -334,7 +334,7 @@ Bundle buildBundle(const QString &languageCode, bool darkTheme,
     bundle.toggleLibraryLogs = libraryLogsVisible ? QStringLiteral("Ausblenden ⬆") : QStringLiteral("Protokolle anzeigen ⬇");
     bundle.updateButton = QStringLiteral("System aktualisieren");
     bundle.welcomeNext = QStringLiteral("Weiter");
-    bundle.welcomeFinish = QStringLiteral("ro-Assist öffnen");
+    bundle.welcomeFinish = QStringLiteral("Los geht's");
     bundle.welcomeProgress = QStringLiteral("Schritt %1 von %2");
     bundle.dashboardGreeting = QStringLiteral("Willkommen bei Ro-ASD");
     bundle.dashboardDescription = QStringLiteral("Wählen Sie einen Wartungsschritt, um das System vorbereitet zu halten.");
@@ -359,7 +359,7 @@ Bundle buildBundle(const QString &languageCode, bool darkTheme,
     bundle.slide4Description = QStringLiteral("Als Open-Source-Softwareentwicklungsclub der Yozgat-Bozok-Universität arbeiten wir am Ro-ASD-Projekt.");
     bundle.communityButton = QStringLiteral("Dem Club beitreten");
     bundle.slide5Title = QStringLiteral("Grundlegende Spielwerkzeuge");
-    bundle.slide5Description = QStringLiteral("GameMode, MangoHud und Vulkan-Werkzeuge installieren oder aktualisieren. Treiber bleiben Aufgabe von ro Control.");
+    bundle.slide5Description = QStringLiteral("GameMode, MangoHud und Vulkan-Werkzeuge installieren oder aktualisieren. Treiber bleiben Aufgabe von Hardware Center.");
     bundle.librarySlideButton = QStringLiteral("Spielwerkzeuge öffnen");
     bundle.slide6Title = QStringLiteral("Datenschutz und Telemetrie");
     bundle.slide6Description = QStringLiteral("Wählen Sie die Datenfreigabe, die Ro-ASD bei der Fehlerdiagnose hilft.");
@@ -409,7 +409,7 @@ Bundle buildBundle(const QString &languageCode, bool darkTheme,
     bundle.toggleLibraryLogs = libraryLogsVisible ? QStringLiteral("Masquer ⬆") : QStringLiteral("Afficher les journaux ⬇");
     bundle.updateButton = QStringLiteral("Mettre le système à jour");
     bundle.welcomeNext = QStringLiteral("Suivant");
-    bundle.welcomeFinish = QStringLiteral("Ouvrir ro-Assist");
+    bundle.welcomeFinish = QStringLiteral("Commencer");
     bundle.welcomeProgress = QStringLiteral("Étape %1 sur %2");
     bundle.dashboardGreeting = QStringLiteral("Bienvenue dans Ro-ASD");
     bundle.dashboardDescription = QStringLiteral("Choisissez une étape de maintenance pour garder le système prêt.");
@@ -434,7 +434,7 @@ Bundle buildBundle(const QString &languageCode, bool darkTheme,
     bundle.slide4Description = QStringLiteral("Nous travaillons sur le projet Ro-ASD au sein du club de développement de logiciels libres de l'université Yozgat Bozok.");
     bundle.communityButton = QStringLiteral("Rejoindre le club");
     bundle.slide5Title = QStringLiteral("Outils de jeu de base");
-    bundle.slide5Description = QStringLiteral("Installez ou mettez à jour GameMode, MangoHud et les outils Vulkan. Les pilotes restent dans ro Control.");
+    bundle.slide5Description = QStringLiteral("Installez ou mettez à jour GameMode, MangoHud et les outils Vulkan. Les pilotes restent dans Hardware Center.");
     bundle.librarySlideButton = QStringLiteral("Ouvrir les outils de jeu");
     bundle.slide6Title = QStringLiteral("Confidentialité et télémétrie");
     bundle.slide6Description = QStringLiteral("Choisissez le niveau de partage qui aidera Ro-ASD à diagnostiquer les problèmes.");
@@ -477,6 +477,11 @@ Bundle buildBundle(const QString &languageCode, bool darkTheme,
     bundle.telemetryDescriptionExtended = QStringLiteral("Fournit des signaux de diagnostic plus détaillés ; le contenu utilisateur et les identifiants uniques restent exclus.");
   }
   return bundle;
+}
+
+QString applicationName(const QString &languageCode) {
+  return isTurkish(languageCode) ? QStringLiteral("Hoş Geldiniz")
+                                 : QStringLiteral("Welcome");
 }
 
 QString aboutTitle(const QString &languageCode) {
@@ -814,25 +819,25 @@ QString nouveauRiskWarning(const QString &languageCode,
                            bool roControlAvailable) {
   if (isGerman(languageCode))
     return roControlAvailable
-               ? QStringLiteral("NVIDIA-GPU mit nouveau erkannt. Kernel- oder Grafikaktualisierungen können nach dem Neustart ein schwarzes Bild auslösen. Prüfen Sie die Hardwaredetails in ro Control.")
-               : QStringLiteral("NVIDIA-GPU mit nouveau erkannt. Kernel- oder Grafikaktualisierungen können nach dem Neustart ein schwarzes Bild auslösen. ro Control ist nicht installiert.");
+               ? QStringLiteral("NVIDIA-GPU mit nouveau erkannt. Kernel- oder Grafikaktualisierungen können nach dem Neustart ein schwarzes Bild auslösen. Prüfen Sie die Hardwaredetails in Hardware Center.")
+               : QStringLiteral("NVIDIA-GPU mit nouveau erkannt. Kernel- oder Grafikaktualisierungen können nach dem Neustart ein schwarzes Bild auslösen. Hardware Center ist nicht installiert.");
   if (isFrench(languageCode))
     return roControlAvailable
-               ? QStringLiteral("GPU NVIDIA avec nouveau détecté. Les mises à jour du noyau ou de la pile graphique peuvent provoquer un écran noir après redémarrage. Vérifiez les détails dans ro Control.")
-               : QStringLiteral("GPU NVIDIA avec nouveau détecté. Les mises à jour du noyau ou de la pile graphique peuvent provoquer un écran noir après redémarrage. ro Control n'est pas installé.");
+               ? QStringLiteral("GPU NVIDIA avec nouveau détecté. Les mises à jour du noyau ou de la pile graphique peuvent provoquer un écran noir après redémarrage. Vérifiez les détails dans Hardware Center.")
+               : QStringLiteral("GPU NVIDIA avec nouveau détecté. Les mises à jour du noyau ou de la pile graphique peuvent provoquer un écran noir après redémarrage. Hardware Center n'est pas installé.");
   if (isTurkish(languageCode)) {
     return roControlAvailable
-               ? QStringLiteral("NVIDIA GPU ve nouveau algılandı. Kernel veya grafik yığını güncellemeleri yeniden başlatma sonrası siyah ekran riski taşıyabilir. Donanım ayrıntılarını ro Control'de kontrol edin.")
-               : QStringLiteral("NVIDIA GPU ve nouveau algılandı. Kernel veya grafik yığını güncellemeleri yeniden başlatma sonrası siyah ekran riski taşıyabilir. ro Control kurulu değil.");
+               ? QStringLiteral("NVIDIA GPU ve nouveau algılandı. Kernel veya grafik yığını güncellemeleri yeniden başlatma sonrası siyah ekran riski taşıyabilir. Donanım ayrıntılarını Donanım Merkezi'nde kontrol edin.")
+               : QStringLiteral("NVIDIA GPU ve nouveau algılandı. Kernel veya grafik yığını güncellemeleri yeniden başlatma sonrası siyah ekran riski taşıyabilir. Donanım Merkezi kurulu değil.");
   }
   if (isSpanish(languageCode)) {
     return roControlAvailable
-               ? QStringLiteral("Se detectó GPU NVIDIA con nouveau. Las actualizaciones del kernel o la pila gráfica pueden causar pantalla negra tras reiniciar. Revise los detalles en ro Control.")
-               : QStringLiteral("Se detectó GPU NVIDIA con nouveau. Las actualizaciones del kernel o la pila gráfica pueden causar pantalla negra tras reiniciar. ro Control no está instalado.");
+               ? QStringLiteral("Se detectó GPU NVIDIA con nouveau. Las actualizaciones del kernel o la pila gráfica pueden causar pantalla negra tras reiniciar. Revise los detalles en Hardware Center.")
+               : QStringLiteral("Se detectó GPU NVIDIA con nouveau. Las actualizaciones del kernel o la pila gráfica pueden causar pantalla negra tras reiniciar. Hardware Center no está instalado.");
   }
   return roControlAvailable
-             ? QStringLiteral("NVIDIA GPU with nouveau detected. Kernel or graphics stack updates can cause a black screen after reboot. Check hardware details in ro Control.")
-             : QStringLiteral("NVIDIA GPU with nouveau detected. Kernel or graphics stack updates can cause a black screen after reboot. ro Control is not installed.");
+             ? QStringLiteral("NVIDIA GPU with nouveau detected. Kernel or graphics stack updates can cause a black screen after reboot. Check hardware details in Hardware Center.")
+             : QStringLiteral("NVIDIA GPU with nouveau detected. Kernel or graphics stack updates can cause a black screen after reboot. Hardware Center is not installed.");
 }
 
 QString lowDiskWarning(const QString &languageCode) {
@@ -855,19 +860,19 @@ QString roControlButtonText(const QString &languageCode,
                             bool roControlAvailable) {
   if (!roControlAvailable)
     return roControlMissingMessage(languageCode);
-  RETURN_ADDITIONAL_TRANSLATION("ro Control öffnen", "Ouvrir ro Control")
+  RETURN_ADDITIONAL_TRANSLATION("Hardware Center öffnen", "Ouvrir Hardware Center")
   return isTurkish(languageCode)
-             ? QStringLiteral("ro Control'ü Aç")
-             : (isSpanish(languageCode) ? QStringLiteral("Abrir ro Control")
-                                        : QStringLiteral("Open ro Control"));
+             ? QStringLiteral("Donanım Merkezi'ni Aç")
+             : (isSpanish(languageCode) ? QStringLiteral("Abrir Hardware Center")
+                                        : QStringLiteral("Open Hardware Center"));
 }
 
 QString roControlMissingMessage(const QString &languageCode) {
-  RETURN_ADDITIONAL_TRANSLATION("ro Control ist nicht installiert", "ro Control n'est pas installé")
+  RETURN_ADDITIONAL_TRANSLATION("Hardware Center ist nicht installiert", "Hardware Center n'est pas installé")
   return isTurkish(languageCode)
-             ? QStringLiteral("ro Control kurulu değil")
-             : (isSpanish(languageCode) ? QStringLiteral("ro Control no está instalado")
-                                        : QStringLiteral("ro Control is not installed"));
+             ? QStringLiteral("Donanım Merkezi kurulu değil")
+             : (isSpanish(languageCode) ? QStringLiteral("Hardware Center no está instalado")
+                                        : QStringLiteral("Hardware Center is not installed"));
 }
 
 QString updateStepStarting(const QString &languageCode, const QString &label,

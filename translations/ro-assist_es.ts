@@ -100,8 +100,8 @@
         <translation>Herramientas básicas de juego</translation>
     </message>
     <message>
-        <source>Install or update GameMode, MangoHud and Vulkan tools. Driver handling stays in ro Control.</source>
-        <translation>Puede instalar o actualizar GameMode, MangoHud y herramientas Vulkan. Los controladores se dejan a ro Control.</translation>
+        <source>Install or update GameMode, MangoHud and Vulkan tools. Driver handling stays in Hardware Center.</source>
+        <translation>Puede instalar o actualizar GameMode, MangoHud y herramientas Vulkan. Los controladores se dejan a Hardware Center.</translation>
     </message>
     <message>
         <source>Open Gaming Tools</source>
@@ -276,8 +276,8 @@
         <translation>Crear la interfaz y salir inmediatamente.</translation>
     </message>
     <message>
-        <source>ro-Assist</source>
-        <translation>ro-Assist</translation>
+        <source>Welcome</source>
+        <translation>Welcome</translation>
     </message>
 </context>
 </TS>

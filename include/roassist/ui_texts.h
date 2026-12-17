@@ -86,6 +86,9 @@ Bundle buildBundle(const QString &languageCode, bool darkTheme,
                    bool updateLogsVisible, bool libraryLogsVisible,
                    bool libraryInstalled);
 
+// User-visible application name (application naming v1): functional, without
+// the "Ro" prefix. Languages without their own name fall back to English.
+QString applicationName(const QString &languageCode);
 QString aboutTitle(const QString &languageCode);
 QString aboutDescription(const QString &languageCode);
 QString developerLabel(const QString &languageCode);

@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="desktop-application">
   <id>io.github.project_ro_asd.ro_assist</id>
-  <name>ro-Assist</name>
+  <name>Welcome</name>
+  <name xml:lang="tr">Hoş Geldiniz</name>
   <summary>Ro-ASD first-run and maintenance center</summary>
   <summary xml:lang="tr">Ro-ASD ilk kurulum ve bakım merkezi</summary>
   <summary xml:lang="es">Centro de primer inicio y mantenimiento de Ro-ASD</summary>
@@ -9,9 +10,9 @@
   <project_license>GPL-3.0-or-later</project_license>
   <launchable type="desktop-id">ro-assist.desktop</launchable>
   <description>
-    <p>ro-Assist guides Ro-ASD users through controlled system updates, recommended setup actions, project resources, and safe handoff to ro Control for hardware and driver status.</p>
-    <p xml:lang="tr">ro-Assist, Ro-ASD kullanıcılarını kontrollü sistem güncellemeleri, önerilen hazırlık adımları, proje kaynakları ve donanım/sürücü durumu için ro Control yönlendirmesiyle destekler.</p>
-    <p xml:lang="es">ro-Assist guía a los usuarios de Ro-ASD por actualizaciones controladas, acciones de preparación recomendadas, recursos del proyecto y derivación segura a ro Control para hardware y controladores.</p>
+    <p>This first-run and maintenance center guides Ro-ASD users through controlled system updates, recommended setup actions, project resources, and safe handoff to Hardware Center for hardware and driver status.</p>
+    <p xml:lang="tr">Bu ilk kurulum ve bakım merkezi, Ro-ASD kullanıcılarını kontrollü sistem güncellemeleri, önerilen hazırlık adımları, proje kaynakları ve donanım/sürücü durumu için Donanım Merkezi yönlendirmesiyle destekler.</p>
+    <p xml:lang="es">Este centro de primer inicio y mantenimiento guía a los usuarios de Ro-ASD por actualizaciones controladas, acciones de preparación recomendadas, recursos del proyecto y derivación segura a Hardware Center para hardware y controladores.</p>
   </description>
   <categories>
     <category>System</category>

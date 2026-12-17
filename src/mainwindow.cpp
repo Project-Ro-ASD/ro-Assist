@@ -1686,6 +1686,13 @@ void MainWindow::updateUiTextAndImages() {
       currentLanguageCode(), currentTheme == Dark, logConsole->isVisible(),
       libraryLogConsole->isVisible(), isLibraryInstalled);
 
+  // Keep the display name equal to the title so Qt never appends a second,
+  // differently translated name to the window title.
+  const QString applicationName =
+      RoAssist::UiTexts::applicationName(currentLanguageCode());
+  QGuiApplication::setApplicationDisplayName(applicationName);
+  setWindowTitle(applicationName);
+
   langBtn->setText(bundle.languageButton);
   themeToggleBtn->setText(bundle.themeToggle);
   networkStatusLabel->setText(bundle.networkStatus);

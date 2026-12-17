@@ -1,7 +1,8 @@
 [Desktop Entry]
 Type=Application
 Version=1.0
-Name=ro-Assist
+Name=Welcome
+Name[tr]=Hoş Geldiniz
 GenericName=First-Run and Maintenance Center
 GenericName[tr]=İlk Kurulum ve Bakım Merkezi
 GenericName[es]=Centro de Primer Inicio y Mantenimiento
@@ -12,5 +13,6 @@ Exec=env QT_QPA_PLATFORM=xcb QT_XCB_GL_INTEGRATION=xcb_glx ro-assist
 Icon=ro-assist
 Terminal=false
 Categories=System;Qt;KDE;
-Keywords=fedora;ro-asd;update;dnf;flatpak;snap;kde;maintenance;welcome;
+Keywords=ro-Assist;roAssist;ro-assist;fedora;ro-asd;update;dnf;flatpak;snap;kde;maintenance;welcome;
+Keywords[tr]=ro-Assist;roAssist;ro-assist;fedora;ro-asd;güncelleme;dnf;flatpak;snap;kde;bakım;hoş geldiniz;karşılama;
 StartupNotify=true
