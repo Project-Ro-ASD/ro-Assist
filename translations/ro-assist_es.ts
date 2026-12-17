@@ -152,12 +152,12 @@
         <translation>Cerrar</translation>
     </message>
     <message>
-        <source>Ro-Store Not Found</source>
-        <translation>Ro-Store no encontrado</translation>
+        <source>Software Store Not Found</source>
+        <translation>Software Store no encontrado</translation>
     </message>
     <message>
-        <source>Ro-Store could not be started. Check that the ro-store package is installed.</source>
-        <translation>No se pudo iniciar Ro-Store. Compruebe que el paquete ro-store está instalado.</translation>
+        <source>Software Store could not be started. Check that the ro-store package is installed.</source>
+        <translation>No se pudo iniciar Software Store. Compruebe que el paquete ro-store está instalado.</translation>
     </message>
     <message>
         <source>Error</source>
