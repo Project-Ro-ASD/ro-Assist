@@ -41,7 +41,10 @@ jobs:
             cmake \
             ninja-build \
             qt6-qtbase-devel \
+            qt6-qtdeclarative-devel \
             qt6-qttools-devel \
+            qt6-qtimageformats \
+            kf6-kirigami \
             desktop-file-utils \
             appstream
 

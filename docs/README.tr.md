@@ -1,45 +1,50 @@
 # ro-Assist
 
-**Ro-ASD için ilk kurulum, bakım ve güvenli güncelleme merkezi.**
+**Hoş Geldiniz: Ro-ASD'nin ilk oturum turu.**
 
-ro-Assist, Fedora 44 KDE Plasma tabanlı Ro-ASD kurulumlarında ilk açılış
-rehberini, rutin güncellemeleri, isteğe bağlı hazırlık araçlarını ve proje
-kaynaklarını tek bir yerel masaüstü akışında birleştiren Qt 6 uygulamasıdır.
+ro-Assist (kullanıcıya görünen adı *Hoş Geldiniz*, İngilizcede *Welcome*),
+Ro-ASD kurulumunun ilk KDE Plasma oturumunda açılan kısa bir turdur.
+Masaüstünü ve sistemle gelen uygulamaları tanıtır:
 
----
+| Sayfa | Gösterdiği |
+| :--- | :--- |
+| KDE Plasma | Panel ve uygulama başlatıcı |
+| Arayın, geçiş yapın | KRunner (Alt + Boşluk) ve Genel Bakış (Meta + W) |
+| Uygulama Mağazası | Kategoriden oyun bulma ve önizleme |
+| Donanım Merkezi | Canlı genel bakış ve güç profili |
+| Galeri | Aylara göre fotoğraflar ve canlı fotoğraf |
+| Müzik | Albümler, şarkılar ve Şimdi Çalıyor |
+| Günlük işler | Dosyalar, Ekran Görüntüsü ve Yazıcılar |
 
-## Temel Yetenekler
+Her sayfada, uygulamanın gerçek ekran görüntülerinden hazırlanmış kısa bir
+sahne oynar: imleç hedefe gider, tıklama halkası açılır, sonda yavaşça
+yakınlaşılır. Plasma'da animasyonlar kapalıysa sahnenin son karesi durgun
+gösterilir. Uygulama sayfalarındaki düğme uygulamayı açar; uygulama kurulu
+değilse Uygulama Mağazası'nda gösterir.
 
-- DNF güncellemelerini Polkit üzerinden yürütür; Flatpak ve Snap adımlarını
-  yalnızca ilgili araçlar kuruluysa ekler.
-- Güncelleme öncesinde düşük disk alanını, bekleyen yeniden başlatmayı ve
-  NVIDIA kart üzerinde etkin `nouveau` modülünü kontrol eder.
-- İlk açılışta rehber akışını gösterir; daha sonraki açılışlarda responsive
-  bakım panelini açar.
-- GameMode, MangoHud ve Vulkan araçlarını; ayrıca `ro-printer-support` ile
-  isteğe bağlı yazıcı/tarayıcı desteğini sunar.
-- Telemetri tercihini yalnızca yerelde saklar. 0.2.1 sürümü telemetri verisi
-  göndermez.
-- Grafik sürücüsü kurmaz veya kaldırmaz; riskli grafik durumlarında donanım ve
-  sürücü yönetimi için [ro-Control](https://github.com/Project-Ro-ASD/ro-Control)
-  uygulamasına yönlendirir.
+ro-Assist sistemde iş yapmaz: paket güncellemez, sürücü kurmaz, ayar
+değiştirmez. 0.2 serisindeki bakım merkezi kaldırıldı; güncellemeler
+Uygulama Mağazası'nda, yazıcılar Sistem Ayarları'ndadır.
 
-## Komut Satırı Hızlı Başvuru
+Arayüz, Ro-ASD kurulum aracıyla aynı dilleri destekler: Türkçe, İngilizce,
+İspanyolca, Almanca, Fransızca, Brezilya Portekizcesi, İtalyanca, Rusça,
+Basitleştirilmiş Çince, Japonca, Arapça ve Farsça (sağdan sola).
+
+## Komut Satırı
 
 | Komut | Açıklama |
 | :--- | :--- |
-| `ro-assist --help` | Kullanılabilir seçenekleri listeler. |
-| `ro-assist --version` | Uygulama sürümünü gösterir. |
-| `ro-assist --autostart` | Hoş geldin akışını yalnızca henüz tamamlanmadıysa başlatır. |
-| `ro-assist --reset-welcome` | Hoş geldin tamamlanma kaydını siler. |
-| `ro-assist --smoke-test` | Arayüzü oluşturur ve çıkar; paketleme doğrulaması içindir. |
+| `ro-assist` | Turu açar. |
+| `ro-assist --autostart` | Tur henüz görülmediyse açar (oturum açılışındaki otomatik başlatma). |
+| `ro-assist --reset-welcome` | Turu bir sonraki oturumda yeniden gösterir. |
+| `ro-assist --language <kod>` | Başka bir arayüz dili kullanır (`tr`, `pt_BR`, `ar` …). |
+| `ro-assist --page <n>` | Turu *n*. sayfadan açar (0 = karşılama, 8 = bitiş). |
+| `ro-assist --smoke-test` | Bütün sayfaları açar, bütün sahne karelerini denetler ve çıkar. |
+| `ro-assist --screenshot <dosya>` | `--screenshot-delay` ms sonra pencere görüntüsünü kaydeder ve çıkar (QA). |
 
 ## Belgeler
 
 - [Kurulum ve sistem entegrasyonu](INSTALL.md)
 - [Derleme ve test](BUILD.md)
-- [Mimari ve bakım akışı](ARCHITECTURE.md)
-- [Yapılandırma başvurusu](CONFIGURATION.md)
-
-Detaylı teknik belgeler İngilizcedir; uygulama Türkçe, İngilizce, İspanyolca,
-Almanca ve Fransızca arayüz metinleri sunar.
+- [Mimari](ARCHITECTURE.md)
+- [Yapılandırma](CONFIGURATION.md)
