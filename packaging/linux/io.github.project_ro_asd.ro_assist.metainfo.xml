@@ -21,8 +21,7 @@
   <developer id="io.github.project_ro_asd">
     <name>Project Ro-ASD</name>
   </developer>
-  <url type="homepage">https://www.ro-asd.org</url>
-  <url type="vcs-browser">https://github.com/Project-Ro-ASD/ro-Assist</url>
+  <url type="homepage">https://github.com/Project-Ro-ASD/ro-Assist</url>
   <url type="bugtracker">https://github.com/Project-Ro-ASD/ro-Assist/issues</url>
   <content_rating type="oars-1.1"/>
   <releases>
