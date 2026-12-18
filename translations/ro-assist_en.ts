@@ -1,283 +1,399 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE TS>
-<TS version="2.1" language="en">
+<TS version="2.1" language="en" sourcelanguage="en">
 <context>
-    <name>MainWindow</name>
+    <name>DonePage</name>
     <message>
-        <source>Türkçe</source>
-        <translation>Türkçe</translation>
+        <location filename="../qml/DonePage.qml" line="46"/>
+        <source>You&apos;re all set</source>
+        <translation>You&apos;re all set</translation>
     </message>
     <message>
-        <source>English</source>
-        <translation>English</translation>
+        <location filename="../qml/DonePage.qml" line="54"/>
+        <source>If you have a question, the documentation is on our website. You can open this tour again from Welcome in the application launcher.</source>
+        <translation>If you have a question, the documentation is on our website. You can open this tour again from Welcome in the application launcher.</translation>
     </message>
     <message>
-        <source>Español</source>
-        <translation>Español</translation>
-    </message>
-    <message>
-        <source>Light</source>
-        <translation>Light</translation>
-    </message>
-    <message>
-        <source>Dark</source>
-        <translation>Dark</translation>
-    </message>
-    <message>
-        <source>No Internet Connection</source>
-        <translation>No Internet Connection</translation>
-    </message>
-    <message>
-        <source>Back</source>
-        <translation>Back</translation>
-    </message>
-    <message>
-        <source>Hide</source>
-        <translation>Hide</translation>
-    </message>
-    <message>
-        <source>Show Logs</source>
-        <translation>Show Logs</translation>
-    </message>
-    <message>
-        <source>Current Version</source>
-        <translation>Current Version</translation>
-    </message>
-    <message>
-        <source>Update System</source>
-        <translation>Update System</translation>
-    </message>
-    <message>
-        <source>Update Your System With Control</source>
-        <translation>Update Your System With Control</translation>
-    </message>
-    <message>
-        <source>Shows update risks and tracks DNF, Flatpak and Snap as separate steps.</source>
-        <translation>Shows update risks and tracks DNF, Flatpak and Snap as separate steps.</translation>
-    </message>
-    <message>
-        <source>Go to Update Screen</source>
-        <translation>Go to Update Screen</translation>
-    </message>
-    <message>
-        <source>Follow Us on Social Media</source>
-        <translation>Follow Us on Social Media</translation>
-    </message>
-    <message>
-        <source>Discover Our App Store</source>
-        <translation>Discover Our App Store</translation>
-    </message>
-    <message>
-        <source>Browse our custom application store.</source>
-        <translation>Browse our custom application store.</translation>
-    </message>
-    <message>
-        <source>Go to App Store</source>
-        <translation>Go to App Store</translation>
-    </message>
-    <message>
-        <source>Explore Our Custom App Store</source>
-        <translation>Explore Our Custom App Store</translation>
-    </message>
-    <message>
-        <source>Open App / Store</source>
-        <translation>Open App / Store</translation>
-    </message>
-    <message>
-        <source>Who Are We? Discover Our Community</source>
-        <translation>Who Are We? Discover Our Community</translation>
-    </message>
-    <message>
-        <source>As Yozgat Bozok University Open Source Software Development Club, we work for the ro-ASD project.</source>
-        <translation>As Yozgat Bozok University Open Source Software Development Club, we work for the ro-ASD project.</translation>
-    </message>
-    <message>
-        <source>Join the Club</source>
-        <translation>Join the Club</translation>
-    </message>
-    <message>
-        <source>Basic Gaming Tools</source>
-        <translation>Basic Gaming Tools</translation>
-    </message>
-    <message>
-        <source>Install or update GameMode, MangoHud and Vulkan tools. Driver handling stays in Hardware Center.</source>
-        <translation>Install or update GameMode, MangoHud and Vulkan tools. Driver handling stays in Hardware Center.</translation>
-    </message>
-    <message>
-        <source>Open Gaming Tools</source>
-        <translation>Open Gaming Tools</translation>
-    </message>
-    <message>
-        <source>GameMode, MangoHud and Vulkan tools can be prepared.</source>
-        <translation>GameMode, MangoHud and Vulkan tools can be prepared.</translation>
-    </message>
-    <message>
-        <source>Logs...</source>
-        <translation>Logs...</translation>
-    </message>
-    <message>
+        <location filename="../qml/DonePage.qml" line="60"/>
         <source>Website</source>
         <translation>Website</translation>
     </message>
     <message>
-        <source>Install Tools</source>
-        <translation>Install Tools</translation>
+        <location filename="../qml/DonePage.qml" line="65"/>
+        <source>Source code</source>
+        <translation>Source code</translation>
     </message>
+</context>
+<context>
+    <name>Main</name>
     <message>
-        <source>Update Tools</source>
-        <translation>Update Tools</translation>
-    </message>
-    <message>
-        <source>Checking for updates...</source>
-        <translation>Checking for updates...</translation>
-    </message>
-    <message>
-        <source>About</source>
-        <translation>About</translation>
-    </message>
-    <message>
-        <source>Yozgat Bozok University Open Source Software Development Club ro-ASD project system management tool.</source>
-        <translation>Yozgat Bozok University Open Source Software Development Club ro-ASD project system management tool.</translation>
-    </message>
-    <message>
-        <source>Developer</source>
-        <translation>Developer</translation>
-    </message>
-    <message>
-        <source>Year</source>
-        <translation>Year</translation>
-    </message>
-    <message>
-        <source>Close</source>
-        <translation>Close</translation>
-    </message>
-    <message>
-        <source>Software Store Not Found</source>
-        <translation>Software Store Not Found</translation>
-    </message>
-    <message>
-        <source>Software Store could not be started. Check that the ro-store package is installed.</source>
-        <translation>Software Store could not be started. Check that the ro-store package is installed.</translation>
-    </message>
-    <message>
-        <source>Error</source>
-        <translation>Error</translation>
-    </message>
-    <message>
-        <source>Info</source>
-        <translation>Info</translation>
-    </message>
-    <message>
-        <source>Critical Error</source>
-        <translation>Critical Error</translation>
-    </message>
-    <message>
-        <source>No internet connection!</source>
-        <translation>No internet connection!</translation>
-    </message>
-    <message>
-        <source>Another operation is already running.</source>
-        <translation>Another operation is already running.</translation>
-    </message>
-    <message>
-        <source>Installing gaming tools...</source>
-        <translation>Installing gaming tools...</translation>
-    </message>
-    <message>
-        <source>System update starting...</source>
-        <translation>System update starting...</translation>
-    </message>
-    <message>
-        <source>Libraries installed.</source>
-        <translation>Libraries installed.</translation>
-    </message>
-    <message>
-        <source>All operations completed successfully.</source>
-        <translation>All operations completed successfully.</translation>
-    </message>
-    <message>
-        <source>Process Failed!</source>
-        <translation>Process Failed!</translation>
-    </message>
-    <message>
-        <source>Error occurred in process.</source>
-        <translation>Error occurred in process.</translation>
-    </message>
-    <message>
-        <source>Error occurred during process.</source>
-        <translation>Error occurred during process.</translation>
-    </message>
-    <message>
-        <source>System is busy...</source>
-        <translation>System is busy...</translation>
-    </message>
-    <message>
-        <source>Network Error</source>
-        <translation>Network Error</translation>
-    </message>
-    <message>
-        <source>Wrong Password!</source>
-        <translation>Wrong Password!</translation>
-    </message>
-    <message>
-        <source>Wrong password or no sudo permission!</source>
-        <translation>Wrong password or no sudo permission!</translation>
-    </message>
-    <message>
-        <source>Checking...</source>
-        <translation>Checking...</translation>
-    </message>
-    <message>
-        <source>Update check failed.</source>
-        <translation>Update check failed.</translation>
-    </message>
-    <message>
-        <source>System Update Available</source>
-        <translation>System Update Available</translation>
-    </message>
-    <message>
-        <source>Your system is currently up to date!</source>
-        <translation>Your system is currently up to date!</translation>
-    </message>
-    <message>
-        <source>Component failed to start.</source>
-        <translation>Component failed to start.</translation>
-    </message>
-    <message>
-        <source>Component crashed.</source>
-        <translation>Component crashed.</translation>
-    </message>
-    <message>
-        <source>Critical Error: </source>
-        <translation>Critical Error: </translation>
-    </message>
-    <message>
-        <source>Process Completed!</source>
-        <translation>Process Completed!</translation>
-    </message>
-    <message>
-        <source>Downloading... %1%</source>
-        <translation>Downloading... %1%</translation>
-    </message>
-    <message>
-        <source>Installing packages... (%1/%2)</source>
-        <translation>Installing packages... (%1/%2)</translation>
-    </message>
-    <message>
-        <source>Ro-ASD desktop assistant for system maintenance</source>
-        <translation>Ro-ASD desktop assistant for system maintenance</translation>
-    </message>
-    <message>
-        <source>Launch from the desktop autostart entry.</source>
-        <translation>Launch from the desktop autostart entry.</translation>
-    </message>
-    <message>
-        <source>Create the UI and exit immediately.</source>
-        <translation>Create the UI and exit immediately.</translation>
-    </message>
-    <message>
+        <location filename="../qml/Main.qml" line="17"/>
         <source>Welcome</source>
         <translation>Welcome</translation>
+    </message>
+    <message>
+        <location filename="../qml/Main.qml" line="73"/>
+        <source>Back</source>
+        <translation>Back</translation>
+    </message>
+    <message>
+        <location filename="../qml/Main.qml" line="86"/>
+        <source>%1 of %2</source>
+        <translation>%1 of %2</translation>
+    </message>
+    <message>
+        <location filename="../qml/Main.qml" line="100"/>
+        <source>Skip Tour</source>
+        <translation>Skip Tour</translation>
+    </message>
+    <message>
+        <location filename="../qml/Main.qml" line="106"/>
+        <source>Next</source>
+        <translation>Next</translation>
+    </message>
+    <message>
+        <location filename="../qml/Main.qml" line="113"/>
+        <source>Finish</source>
+        <translation>Finish</translation>
+    </message>
+</context>
+<context>
+    <name>ScenePlayer</name>
+    <message>
+        <location filename="../qml/ScenePlayer.qml" line="138"/>
+        <source>Space</source>
+        <translation>Space</translation>
+    </message>
+    <message>
+        <location filename="../qml/ScenePlayer.qml" line="173"/>
+        <source>Play scene</source>
+        <translation>Play scene</translation>
+    </message>
+    <message>
+        <location filename="../qml/ScenePlayer.qml" line="173"/>
+        <source>Pause scene</source>
+        <translation>Pause scene</translation>
+    </message>
+</context>
+<context>
+    <name>TourData</name>
+    <message>
+        <location filename="../qml/TourData.qml" line="14"/>
+        <location filename="../qml/TourData.qml" line="53"/>
+        <source>Software Store</source>
+        <translation>Software Store</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="15"/>
+        <location filename="../qml/TourData.qml" line="67"/>
+        <source>Hardware Center</source>
+        <translation>Hardware Center</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="16"/>
+        <location filename="../qml/TourData.qml" line="81"/>
+        <source>Gallery</source>
+        <translation>Gallery</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="17"/>
+        <location filename="../qml/TourData.qml" line="97"/>
+        <source>Music</source>
+        <translation>Music</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="18"/>
+        <source>Files</source>
+        <translation>Files</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="19"/>
+        <source>Screenshot</source>
+        <translation>Screenshot</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="20"/>
+        <source>Printers</source>
+        <translation>Printers</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="26"/>
+        <location filename="../qml/TourData.qml" line="39"/>
+        <source>Desktop</source>
+        <translation>Desktop</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="26"/>
+        <source>KDE Plasma</source>
+        <translation>KDE Plasma</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="27"/>
+        <source>Ro-ASD comes with the KDE Plasma desktop.</source>
+        <translation>Ro-ASD comes with the KDE Plasma desktop.</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="28"/>
+        <source>The panel at the bottom of the screen is where everything starts: the launcher on the left opens every app, open windows sit in the middle, and sound, network and notifications live in the tray on the right.</source>
+        <translation>The panel at the bottom of the screen is where everything starts: the launcher on the left opens every app, open windows sit in the middle, and sound, network and notifications live in the tray on the right.</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="31"/>
+        <source>Ro desktop with the panel at the bottom</source>
+        <translation>Ro desktop with the panel at the bottom</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="31"/>
+        <source>Launcher open, Favorites</source>
+        <translation>Launcher open, Favorites</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="39"/>
+        <source>Search and switch</source>
+        <translation>Search and switch</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="40"/>
+        <source>Work without leaving the keyboard.</source>
+        <translation>Work without leaving the keyboard.</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="41"/>
+        <source>Alt + Space opens search, Meta + W shows all windows, Alt + Tab switches between them. Meta is the key with the Windows logo.</source>
+        <translation>Alt + Space opens search, Meta + W shows all windows, Alt + Tab switches between them. Meta is the key with the Windows logo.</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="44"/>
+        <source>Two windows on the desktop</source>
+        <translation>Two windows on the desktop</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="44"/>
+        <source>KRunner with m typed</source>
+        <translation>KRunner with m typed</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="44"/>
+        <source>KRunner with mu typed</source>
+        <translation>KRunner with mu typed</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="45"/>
+        <source>KRunner, first result Music</source>
+        <translation>KRunner, first result Music</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="45"/>
+        <source>Overview: windows and desktops</source>
+        <translation>Overview: windows and desktops</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="53"/>
+        <location filename="../qml/TourData.qml" line="67"/>
+        <location filename="../qml/TourData.qml" line="81"/>
+        <location filename="../qml/TourData.qml" line="97"/>
+        <source>App</source>
+        <translation>App</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="54"/>
+        <source>Open Software Store</source>
+        <translation>Open Software Store</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="55"/>
+        <source>Find, install and update apps in one place.</source>
+        <translation>Find, install and update apps in one place.</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="56"/>
+        <source>You choose apps like your web browser and office suite. System and app updates and Flatpak apps are in the same place.</source>
+        <translation>You choose apps like your web browser and office suite. System and app updates and Flatpak apps are in the same place.</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="59"/>
+        <source>Software Store home</source>
+        <translation>Software Store home</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="59"/>
+        <source>Explore, Games category</source>
+        <translation>Explore, Games category</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="59"/>
+        <source>SuperTuxKart preview with Install</source>
+        <translation>SuperTuxKart preview with Install</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="68"/>
+        <source>Open Hardware Center</source>
+        <translation>Open Hardware Center</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="69"/>
+        <source>See what is inside your computer.</source>
+        <translation>See what is inside your computer.</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="70"/>
+        <source>Watch the temperature and load of your processor, graphics card and disks live; install the recommended graphics driver and pick a power profile that fits your work.</source>
+        <translation>Watch the temperature and load of your processor, graphics card and disks live; install the recommended graphics driver and pick a power profile that fits your work.</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="73"/>
+        <source>Hardware Center overview</source>
+        <translation>Hardware Center overview</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="73"/>
+        <source>Power page, Balanced selected</source>
+        <translation>Power page, Balanced selected</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="73"/>
+        <source>Power page, Performance selected</source>
+        <translation>Power page, Performance selected</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="82"/>
+        <source>Open Gallery</source>
+        <translation>Open Gallery</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="83"/>
+        <source>Your photos and videos in one place.</source>
+        <translation>Your photos and videos in one place.</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="84"/>
+        <source>Gallery arranges the photos and videos in the folders you choose by the date they were taken, and recognises live photos and 360° content. Your files stay on your computer.</source>
+        <translation>Gallery arranges the photos and videos in the folders you choose by the date they were taken, and recognises live photos and 360° content. Your files stay on your computer.</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="87"/>
+        <source>Gallery by month</source>
+        <translation>Gallery by month</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="87"/>
+        <source>Live photo in the viewer</source>
+        <translation>Live photo in the viewer</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="87"/>
+        <location filename="../qml/TourData.qml" line="88"/>
+        <location filename="../qml/TourData.qml" line="88"/>
+        <source>Live photo playing</source>
+        <translation>Live photo playing</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="99"/>
+        <source>Open Music</source>
+        <translation>Open Music</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="99"/>
+        <source>Show in Software Store</source>
+        <translation>Show in Software Store</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="100"/>
+        <source>Your music library builds itself.</source>
+        <translation>Your music library builds itself.</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="101"/>
+        <source>Music plays the songs on your computer and builds a library by album, artist and genre from your folders. It has gapless playback and a 10-band equalizer.</source>
+        <translation>Music plays the songs on your computer and builds a library by album, artist and genre from your folders. It has gapless playback and a 10-band equalizer.</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="104"/>
+        <source>Music, Albums</source>
+        <translation>Music, Albums</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="104"/>
+        <source>Music, Songs</source>
+        <translation>Music, Songs</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="104"/>
+        <source>Now Playing</source>
+        <translation>Now Playing</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="112"/>
+        <source>Apps</source>
+        <translation>Apps</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="112"/>
+        <source>Everyday tasks</source>
+        <translation>Everyday tasks</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="113"/>
+        <source>Files, Screenshot and Printers are ready.</source>
+        <translation>Files, Screenshot and Printers are ready.</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="114"/>
+        <source>Your documents and drives are in Files; the Print Screen key opens Screenshot; Printers adds USB and network printers.</source>
+        <translation>Your documents and drives are in Files; the Print Screen key opens Screenshot; Printers adds USB and network printers.</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="117"/>
+        <source>Files, Documents folder</source>
+        <translation>Files, Documents folder</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="117"/>
+        <source>Context menu: Cut, Copy, Rename, Move to Trash</source>
+        <translation>Context menu: Cut, Copy, Rename, Move to Trash</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="118"/>
+        <source>Screenshot region selection</source>
+        <translation>Screenshot region selection</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="118"/>
+        <source>Region selected, toolbar</source>
+        <translation>Region selected, toolbar</translation>
+    </message>
+    <message>
+        <location filename="../qml/TourData.qml" line="118"/>
+        <source>System Settings, Printers</source>
+        <translation>System Settings, Printers</translation>
+    </message>
+</context>
+<context>
+    <name>WelcomePage</name>
+    <message>
+        <location filename="../qml/WelcomePage.qml" line="38"/>
+        <source>Welcome to Ro-ASD</source>
+        <translation>Welcome to Ro-ASD</translation>
+    </message>
+    <message>
+        <location filename="../qml/WelcomePage.qml" line="46"/>
+        <source>Take a short tour of your desktop and the apps that come with your system. You can leave the tour at any time.</source>
+        <translation>Take a short tour of your desktop and the apps that come with your system. You can leave the tour at any time.</translation>
+    </message>
+    <message>
+        <location filename="../qml/WelcomePage.qml" line="54"/>
+        <source>Start Tour</source>
+        <translation>Start Tour</translation>
+    </message>
+    <message>
+        <location filename="../qml/WelcomePage.qml" line="60"/>
+        <source>Not Now</source>
+        <translation>Not Now</translation>
+    </message>
+    <message>
+        <location filename="../qml/WelcomePage.qml" line="71"/>
+        <source>In this tour</source>
+        <translation>In this tour</translation>
     </message>
 </context>
 </TS>

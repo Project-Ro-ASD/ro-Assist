@@ -1,71 +1,60 @@
-# Architecture & Maintenance Workflow
+# Architecture
 
-**ro-Assist** is a single-process C++17 / Qt Widgets desktop application. It
-keeps UI concerns, local system inspection, and privileged package actions
-separate.
-
----
-
-## 1. High-Level Architecture
+**ro-Assist** is a small C++17 / Qt Quick application. The interface is QML;
+C++ only starts the engine and offers a few desktop actions.
 
 ```text
-┌──────────────────────────────────────────────────────┐
-│ Qt Widgets UI                                         │
-│ Welcome flow · dashboard · updates · setup · privacy  │
-└───────────────────────┬──────────────────────────────┘
-                        │
-┌───────────────────────▼──────────────────────────────┐
-│ MainWindow                                             │
-│ UI state · QSettings · QProcess output · localization │
-└───────────────┬──────────────────────┬───────────────┘
-                │                      │
-┌───────────────▼────────────┐ ┌───────▼────────────────┐
-│ SystemUpdateService         │ │ SystemRiskService       │
-│ DNF / Flatpak / Snap plan   │ │ disk, reboot, GPU state │
-└───────────────┬────────────┘ └───────┬────────────────┘
-                │                      │
-┌───────────────▼──────────────────────▼───────────────┐
-│ External system boundary                              │
-│ pkexec · dnf · flatpak · snap · lspci · lsmod         │
-│ needs-restarting · ro-control · KDE utility commands  │
-└──────────────────────────────────────────────────────┘
+┌───────────────────────────────────────────────────────────┐
+│ QML (module org.roasd.RoAssist)                            │
+│ Main · WelcomePage · FeaturePage · DonePage                │
+│ ScenePlayer · ArcProgress · Theme · TourData               │
+└───────────────────────────┬───────────────────────────────┘
+                            │ TourBackend (QML singleton)
+┌───────────────────────────▼───────────────────────────────┐
+│ C++                                                        │
+│ isInstalled · launch · showInStore · openUrl · completed   │
+└───────────────────────────┬───────────────────────────────┘
+                            │
+┌───────────────────────────▼───────────────────────────────┐
+│ Desktop                                                    │
+│ .desktop files · kioclient exec · Software Store D-Bus     │
+│ (org.projectro.RoStore.Navigation1) · default browser      │
+└───────────────────────────────────────────────────────────┘
 ```
 
-## 2. Source Layout
+## Source layout
 
-| Area | Responsibility |
+| Path | Responsibility |
 | :--- | :--- |
-| `src/main.cpp` | CLI parsing, application metadata, KDE/Breeze setup, first-login gating. |
-| `src/mainwindow.cpp` | Widgets UI, navigation, localization, preferences, and asynchronous process handling. |
-| `src/system_services.cpp` | Update-plan construction, risk collection, and ro-Control availability/launch integration. |
-| `src/update_helpers.cpp` | DNF output and transaction-progress parsing. |
-| `src/ui_texts.cpp` | Runtime text catalogue for Turkish, English, Spanish, German, and French. |
-| `tests/` | Unit tests plus offscreen integration tests. |
+| `src/main.cpp` | Command line, translation loading, layout direction, QML engine. |
+| `src/tourbackend.cpp` | Opens apps by desktop id, shows a package in the Software Store, opens https links, stores the "tour seen" flag. |
+| `qml/Main.qml` | Window, page stack, footer (Back, arc progress, Skip, Next/Finish) and the `--smoke-test` walk. |
+| `qml/TourData.qml` | Page texts and scene data: frame count, pointer start, steps and zoom target. |
+| `qml/ScenePlayer.qml` | Plays a scene: pointer, click ring, 200 ms cross-fade, slow zoom, key caps, pause. |
+| `qml/Theme.qml` | Ro-Theme sizes; colours follow the system colour scheme through Kirigami. |
+| `resources/tour/` | Scene frames, `<scene>-<light|dark>-NN.webp`, 1280 px wide. |
+| `translations/` | Qt Linguist files for the 12 installer languages; English is the source language. |
 
-## 3. Update Workflow
+## Scenes
 
-1. The app runs `dnf check-update` to establish initial update status.
-2. It detects whether Flatpak and Snap commands are installed.
-3. `SystemRiskService` collects available root-disk space, reboot status,
-   NVIDIA presence, `nouveau` module status, session type, and ro-Control
-   availability.
-4. On user confirmation, the update plan sequentially launches DNF, Flatpak,
-   and Snap commands. Privileged DNF/Snap commands use `pkexec`.
-5. Output is parsed for transaction/download progress and rendered in the UI.
+A scene is a list of real screenshots of an app plus a timeline. The frames
+were taken on a Ro-ASD test install in QEMU at 200 % scale; app pages show
+only the app window (the panel is cropped). The colour scheme picks the light
+or dark set. Each step of a scene either moves the pointer to a point and
+clicks, shows key caps, or advances on its own. The last frame zooms to 1.14×
+around the scene's target, then the scene starts again.
 
-No graphics driver transaction is performed by ro-Assist. The
-NVIDIA-plus-nouveau warning offers a ro-Control handoff instead.
+Scenes stop on hidden pages and when the user presses pause. When animations
+are turned off in Plasma (`Kirigami.Units.longDuration` is 0) only the final
+frame is shown.
 
-## 4. Responsive UI Boundary
+QML is compiled to byte code only (`--only-bytecode`), so the binary does not
+depend on Qt's private ABI.
 
-`QStackedWidget` owns the top-level pages. Long dashboard, printer-support,
-and privacy/telemetry content is hosted in `QScrollArea` containers so a short
-display (including 1366×768 systems) retains access to every action instead of
-overlapping controls.
+## Desktop actions
 
-## 5. Persistence and Privacy
-
-The application uses the Qt INI `QSettings` backend under the Project-Ro-ASD
-organization. It persists onboarding, printer-support, and telemetry choices
-locally. The telemetry screen records a future-sharing preference; it does not
-create a network telemetry client in this release.
+ro-Assist runs no privileged commands. Apps are started with
+`kioclient exec <desktop file>` (or `gtk-launch` outside KDE). A missing app
+is opened in the Software Store over its navigation D-Bus interface; the
+store itself asks before installing anything. Links are opened only when they
+use https.

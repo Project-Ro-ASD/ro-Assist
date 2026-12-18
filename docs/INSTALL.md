@@ -1,58 +1,49 @@
 # Installation & System Integration
 
-This guide covers installing **ro-Assist** on Fedora 44 KDE Plasma and
-Ro-ASD-based systems.
+This guide covers installing **ro-Assist** on Ro-ASD (Fedora 44, KDE Plasma).
 
 ---
 
 ## 1. Install an RPM
 
-Install a release RPM with DNF so dependencies are resolved automatically:
-
 ```bash
 sudo dnf install -y ./ro-assist-<version>-<release>.<arch>.rpm
 ```
 
-The package targets `x86_64` and `aarch64` Fedora 44 systems. It requires a
-KDE session for the first-login autostart entry; the main application can still
-be started manually with `ro-assist`.
+The package targets `x86_64` and `aarch64`. It needs Qt 6 Quick, Kirigami,
+the Qt image formats plugin (for the WebP scene frames) and, in a KDE session,
+`kioclient` from `kde-cli-tools` to open apps.
 
 ## 2. Installed Files
 
 | Component | Path | Purpose |
 | :--- | :--- | :--- |
-| Launcher | `/usr/bin/ro-assist` | Sets Qt platform defaults, then starts the application. |
-| Application | `/usr/libexec/ro-assist/ro-assist` | Qt desktop binary. |
-| Desktop entry | `/usr/share/applications/ro-assist.desktop` | Menu/Discover integration. |
+| Launcher | `/usr/bin/ro-assist` | Skips autostart for the setup-wizard user, then starts the application. |
+| Application | `/usr/libexec/ro-assist/ro-assist` | Qt Quick binary; scenes and translations are built in. |
+| Desktop entry | `/usr/share/applications/ro-assist.desktop` | Application launcher entry (*Welcome*). |
 | Autostart entry | `/etc/xdg/autostart/ro-assist-autostart.desktop` | First KDE login launch. |
-| AppStream metadata | `/usr/share/metainfo/io.github.project_ro_asd.ro_assist.metainfo.xml` | Discover metadata. |
+| AppStream metadata | `/usr/share/metainfo/io.github.project_ro_asd.ro_assist.metainfo.xml` | Software Store metadata. |
 | Icon | `/usr/share/icons/hicolor/scalable/apps/ro-assist.svg` | Application icon. |
 
 ## 3. First-Login Behavior
 
-KDE launches `ro-assist --autostart` after the panel is available. The command
-opens the onboarding UI only when `welcome/completed` is false; later autostart
-runs exit without showing a window.
-
-To show onboarding again:
+KDE runs `ro-assist --autostart` after the panel is available. The tour opens
+only when `welcome/completed` is false. Finishing, skipping or closing the
+tour sets it, so later logins do not show it again. The tour can always be
+opened from the application launcher.
 
 ```bash
-ro-assist --reset-welcome
-ro-assist
+ro-assist --reset-welcome   # show it again on the next login
 ```
 
-## 4. Optional Integrations
+## 4. Apps Opened by the Tour
 
-- **ro-Control:** Provides the separate graphics-driver and hardware-management
-  workflow. ro-Assist opens it only when installed and required by a detected
-  graphics risk.
-- **Ro-Store:** The app-store card opens `ro-store`. Ro-Store replaces Plasma
-  Discover on Ro-ASD; if it is missing, ro-Assist explains that the
-  `ro-store` package is needed.
-- **Printer support:** Selecting installation runs `pkexec dnf install -y
-  ro-printer-support`.
-- **KDE printer/scanner tools:** ro-Assist opens `kcmshell6 kcm_printer_manager`
-  and `skanpage` when those utilities are available.
+| Page | Desktop id | When missing |
+| :--- | :--- | :--- |
+| Software Store | `org.projectro.RoStore` | Button hidden |
+| Hardware Center | `io.github.projectroasd.rocontrol` | Button hidden |
+| Gallery | `ro-gallery` | Button hidden |
+| Music | `org.roasd.RoMusic` | Opens `ro-music` in the Software Store |
 
 ## 5. Removal
 
@@ -60,6 +51,5 @@ ro-assist
 sudo dnf remove -y ro-assist
 ```
 
-Removing the RPM does not need to remove user preferences. To reset them
-manually, delete `~/.config/Project-Ro-ASD/ro-assist.conf` while the app is not
-running.
+To reset the stored flag manually, delete
+`~/.config/Project-Ro-ASD/ro-assist.conf`.

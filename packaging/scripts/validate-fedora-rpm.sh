@@ -64,3 +64,8 @@ if grep -q '_PRIVATE_API' <<< "$requirements"; then
   echo "RPM must not depend on private Qt ABI symbols." >&2
   exit 1
 fi
+
+# The package's own Requires must be enough to run the tour: every page and
+# every WebP scene frame (Kirigami, Qt Quick, image formats plugin).
+QT_QPA_PLATFORM=offscreen QT_QUICK_CONTROLS_STYLE=Basic QT_FORCE_STDERR_LOGGING=1 \
+  /usr/bin/ro-assist --smoke-test --language tr

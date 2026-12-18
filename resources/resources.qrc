@@ -1,8 +1,0 @@
-<!DOCTYPE RCC><RCC version="1.0">
-<qresource>
-    <file>icons/github.svg</file>
-    <file>icons/globe.svg</file>
-    <file>icons/ro-assist.svg</file>
-    <file>icons/ro-asd-logo.svg</file>
-</qresource>
-</RCC>

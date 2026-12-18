@@ -3,7 +3,7 @@
 Name:           ro-assist
 Version:        0.2.6
 Release:        1%{?dist}
-Summary:        First-run and maintenance center for Ro-ASD systems
+Summary:        Welcome tour for Ro-ASD systems
 ExclusiveArch:  x86_64 aarch64
 
 License:        GPLv3+
@@ -13,15 +13,25 @@ Source0:        %{name}-%{version}.tar.gz
 BuildRequires:  cmake
 BuildRequires:  gcc-c++
 BuildRequires:  qt6-qtbase-devel
+BuildRequires:  qt6-qtdeclarative-devel
 BuildRequires:  qt6-qttools-devel
 BuildRequires:  desktop-file-utils
 BuildRequires:  appstream
+# %%check: smoke tests load the real QML and every WebP scene frame
+BuildRequires:  kf6-kirigami
+BuildRequires:  qt6-qtimageformats
+
+Requires:       kf6-kirigami
+Requires:       qt6-qtdeclarative
+Requires:       qt6-qtimageformats
+Requires:       qt6-qtsvg
+# kioclient opens apps by their desktop entry
+Requires:       kde-cli-tools
 
 %description
-ro-Assist is a first-run and maintenance center for Ro-ASD systems.
-It guides users through controlled DNF, Flatpak, and Snap update workflows,
-basic setup actions, support links, and safe handoff to ro Control for
-hardware and driver status.
+ro-Assist (Welcome) is the Ro-ASD first-login tour. It introduces the
+KDE Plasma desktop and the apps that come with the system with short
+animated scenes taken from the real apps. It does no system work.
 
 %prep
 %autosetup -p1

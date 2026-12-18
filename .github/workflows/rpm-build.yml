@@ -46,7 +46,10 @@ jobs:
             desktop-file-utils \
             appstream \
             qt6-qtbase-devel \
-            qt6-qttools-devel
+            qt6-qtdeclarative-devel \
+            qt6-qttools-devel \
+            qt6-qtimageformats \
+            kf6-kirigami
 
       - name: Build package
         run: |

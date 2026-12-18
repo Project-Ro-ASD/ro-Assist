@@ -3,16 +3,16 @@
   <id>io.github.project_ro_asd.ro_assist</id>
   <name>Welcome</name>
   <name xml:lang="tr">Hoş Geldiniz</name>
-  <summary>Ro-ASD first-run and maintenance center</summary>
-  <summary xml:lang="tr">Ro-ASD ilk kurulum ve bakım merkezi</summary>
-  <summary xml:lang="es">Centro de primer inicio y mantenimiento de Ro-ASD</summary>
+  <summary>Ro-ASD welcome tour</summary>
+  <summary xml:lang="tr">Ro-ASD karşılama turu</summary>
+  <summary xml:lang="es">Recorrido de bienvenida de Ro-ASD</summary>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-3.0-or-later</project_license>
   <launchable type="desktop-id">ro-assist.desktop</launchable>
   <description>
-    <p>This first-run and maintenance center guides Ro-ASD users through controlled system updates, recommended setup actions, project resources, and safe handoff to Hardware Center for hardware and driver status.</p>
-    <p xml:lang="tr">Bu ilk kurulum ve bakım merkezi, Ro-ASD kullanıcılarını kontrollü sistem güncellemeleri, önerilen hazırlık adımları, proje kaynakları ve donanım/sürücü durumu için Donanım Merkezi yönlendirmesiyle destekler.</p>
-    <p xml:lang="es">Este centro de primer inicio y mantenimiento guía a los usuarios de Ro-ASD por actualizaciones controladas, acciones de preparación recomendadas, recursos del proyecto y derivación segura a Hardware Center para hardware y controladores.</p>
+    <p>Welcome is a short tour that opens on the first login. It introduces the KDE Plasma desktop and the apps that come with Ro-ASD, such as the Software Store, Hardware Center, Gallery and Music, with short animated scenes taken from the real apps.</p>
+    <p xml:lang="tr">Hoş Geldiniz, ilk oturumda açılan kısa bir turdur. KDE Plasma masaüstünü ve Ro-ASD ile gelen Uygulama Mağazası, Donanım Merkezi, Galeri ve Müzik gibi uygulamaları, gerçek uygulamalardan alınmış kısa canlandırmalı sahnelerle tanıtır.</p>
+    <p xml:lang="es">Bienvenida es un breve recorrido que se abre en el primer inicio de sesión. Presenta el escritorio KDE Plasma y las aplicaciones que incluye Ro-ASD con escenas animadas tomadas de las aplicaciones reales.</p>
   </description>
   <categories>
     <category>System</category>

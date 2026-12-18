@@ -74,7 +74,8 @@ jobs:
           dnf install -y \
             gcc-c++ git cmake ninja-build rpm-build createrepo_c \
             desktop-file-utils appstream rpmlint \
-            qt6-qtbase-devel qt6-qttools-devel
+            qt6-qtbase-devel qt6-qtdeclarative-devel qt6-qttools-devel \
+            qt6-qtimageformats kf6-kirigami
 
       - name: Build and validate package
         env:

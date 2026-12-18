@@ -1,81 +1,65 @@
 # ro-Assist
 
-**First-run, maintenance, and safe update center for Ro-ASD systems.**
+**Welcome: the Ro-ASD first-login tour.**
 
 ---
 
 ## Overview
 
-**ro-Assist** is the Qt 6 desktop companion for Fedora 44 KDE Plasma-based
-Ro-ASD installations. It turns first-login guidance, routine updates, optional
-setup actions, and project resources into a single, local desktop workflow.
+**ro-Assist** (shown to users as *Welcome*, *Hoş Geldiniz* in Turkish) is a
+short, guided tour that opens on the first KDE Plasma login of a Ro-ASD
+installation. It introduces the desktop and the apps that come with the
+system:
 
-It deliberately does **not** install or remove graphics drivers. When an NVIDIA
-GPU is detected with the `nouveau` module active, ro-Assist highlights the risk
-and hands the user to [ro-Control](https://github.com/Project-Ro-ASD/ro-Control)
-for driver and hardware management.
+| Page | What it shows |
+| :--- | :--- |
+| KDE Plasma | The panel and the application launcher. |
+| Search and switch | KRunner (Alt + Space) and Overview (Meta + W). |
+| Software Store | Finding a game by category and its preview. |
+| Hardware Center | The live overview and the power profile. |
+| Gallery | Photos by month and a live photo. |
+| Music | Albums, songs and Now Playing. |
+| Everyday tasks | Files, Screenshot and Printers. |
 
-### Core Capabilities
+Each page plays a short scene made from real screenshots of the app, with an
+animated pointer, a click ring and a slow zoom. When animations are turned
+off in Plasma, the scene shows its final frame instead. App pages have a
+button that opens the app, or shows it in the Software Store when it is not
+installed.
 
-- **Controlled update workflow:** Runs DNF updates through Polkit and adds
-  Flatpak or Snap update steps only when those tools are installed.
-- **Pre-update safety checks:** Detects low root-disk space, pending restarts,
-  and the NVIDIA-plus-nouveau graphics state before an update begins.
-- **First-run and maintenance hub:** Presents onboarding once, then opens a
-  responsive dashboard on subsequent launches.
-- **Optional setup:** Offers GameMode, MangoHud, and Vulkan utilities, plus
-  opt-in printer and scanner support through `ro-printer-support`.
-- **Privacy preference:** Stores a local telemetry preference only; version
-  0.2.1 does not transmit telemetry data.
-- **Desktop integration:** Uses KDE Breeze when available, follows the desktop
-  language/theme where possible, and supplies a first-login autostart entry.
+ro-Assist does no system work: it does not update packages, install drivers
+or change settings. The maintenance center of the 0.2 series was removed;
+updates live in the Software Store and printers in System Settings.
+
+The interface is available in the same languages as the Ro-ASD installer:
+Turkish, English, Spanish, German, French, Brazilian Portuguese, Italian,
+Russian, Simplified Chinese, Japanese, Arabic and Persian (right-to-left).
 
 ---
 
 ## Command-Line Quick Reference
 
-Launching `ro-assist` with no options opens the desktop application.
-
 | Command | Description |
 | :--- | :--- |
-| `ro-assist --help` | Prints the available command-line options. |
-| `ro-assist --version` | Prints the application version. |
-| `ro-assist --autostart` | Starts the first-run flow only if it has not already been completed. |
-| `ro-assist --reset-welcome` | Clears the completed-onboarding flag; the next launch shows onboarding again. |
-| `ro-assist --smoke-test` | Constructs the UI, processes pending events, and exits. Useful for packaging checks. |
-
----
-
-## Update Safety Model
-
-The maintenance workflow runs these steps in order when available:
-
-1. `pkexec dnf upgrade -y`
-2. `flatpak update -y`
-3. `pkexec snap refresh`
-
-Before this sequence, ro-Assist evaluates root free space, reboot state, and
-the NVIDIA/nouveau combination. A warning is informational and does not change
-packages by itself. Privileged package work always goes through Polkit.
+| `ro-assist` | Opens the tour. |
+| `ro-assist --autostart` | Opens the tour only if it has not been seen yet (used by the login autostart entry). |
+| `ro-assist --reset-welcome` | Shows the tour again on the next login. |
+| `ro-assist --language <code>` | Uses another interface language, for example `tr`, `pt_BR` or `ar`. |
+| `ro-assist --page <n>` | Opens the tour at page *n* (0 = welcome, 8 = finish). |
+| `ro-assist --smoke-test` | Walks through every page, checks every scene frame and exits. |
+| `ro-assist --screenshot <file>` | Saves a window screenshot after `--screenshot-delay` ms and exits (QA). |
 
 ---
 
 ## Documentation
 
-Guides for users, maintainers, and contributors:
-
-- 📦 **[Installation & System Integration](docs/INSTALL.md):** RPM/source
-  installation, installed files, autostart behavior, and removal.
-- 🛠️ **[Build & Testing Guide](docs/BUILD.md):** Fedora prerequisites,
-  CMake/Ninja builds, CTest, and RPM validation.
-- 🏗️ **[Architecture & Maintenance Workflow](docs/ARCHITECTURE.md):** Qt
-  Widgets layers, safety checks, process boundaries, and integration points.
-- ⚙️ **[Configuration Reference](docs/CONFIGURATION.md):** Local QSettings
-  path, preferences, defaults, and reset behavior.
-- 🇹🇷 **[Türkçe README](docs/README.tr.md):** Turkish project overview.
-- 🤝 **[Contributing Guidelines](CONTRIBUTING.md):** Contribution workflow and
-  review expectations.
-- 🔒 **[Security Policy](SECURITY.md):** Vulnerability reporting guidance.
+- 📦 **[Installation & System Integration](docs/INSTALL.md)**
+- 🛠️ **[Build & Testing Guide](docs/BUILD.md)**
+- 🏗️ **[Architecture](docs/ARCHITECTURE.md)**
+- ⚙️ **[Configuration Reference](docs/CONFIGURATION.md)**
+- 🇹🇷 **[Türkçe README](docs/README.tr.md)**
+- 🤝 **[Contributing Guidelines](CONTRIBUTING.md)**
+- 🔒 **[Security Policy](SECURITY.md)**
 
 ---
 
