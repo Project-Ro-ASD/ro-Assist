@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 
 Name:           ro-assist
-Version:        0.2.6
+Version:        0.3.0
 Release:        1%{?dist}
 Summary:        Welcome tour for Ro-ASD systems
 ExclusiveArch:  x86_64 aarch64
@@ -55,6 +55,12 @@ ctest --test-dir redhat-linux-build --output-on-failure
 %{_datadir}/icons/hicolor/scalable/apps/ro-assist.svg
 
 %changelog
+* Fri Dec 18 2026 Project Ro-ASD <contact@roasd.org> - 0.3.0-1
+- Welcome becomes a first-login tour with animated scenes from real screenshots.
+- Rewritten in Qt Quick; follows the Ro light and dark themes; 12 languages.
+- The maintenance center (updates, game tools, printer setup, telemetry) is removed.
+- Runs natively on Wayland.
+
 * Wed Dec 16 2026 Project Ro-ASD <contact@roasd.org> - 0.2.6-1
 - The app-store card opens Ro-Store instead of Plasma Discover.
 - The command-line description names Ro-ASD instead of Fedora KDE.

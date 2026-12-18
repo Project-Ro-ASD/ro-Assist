@@ -5,6 +5,8 @@ All notable user-facing changes are documented here. Version numbers follow
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-18
+
 ### Changed
 
 - ro-Assist is now a first-login tour (*Welcome*). It introduces KDE Plasma,
