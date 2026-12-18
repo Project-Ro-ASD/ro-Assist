@@ -25,6 +25,11 @@
   <url type="bugtracker">https://github.com/Project-Ro-ASD/ro-Assist/issues</url>
   <content_rating type="oars-1.1"/>
   <releases>
+    <release version="0.3.0" date="2026-12-18">
+      <description>
+        <p>Welcome is now a first-login tour of KDE Plasma and the Ro apps, with animated scenes made from real screenshots. The maintenance center is removed: updates are in the Software Store, printers in System Settings and hardware in Hardware Center.</p>
+      </description>
+    </release>
     <release version="0.2.6" date="2026-12-16">
       <description>
         <p>The app-store card opens the Software Store instead of Plasma Discover.</p>
